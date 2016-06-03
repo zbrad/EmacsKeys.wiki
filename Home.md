@@ -11,7 +11,9 @@ Look for an `<InstallationTarget>`, change the `Version` attribute from `[12.0,]
 
 build the solution.  Install using a command like `VSIXInstaller.exe /a EmacsEmulations.vsix`, specifying the full paths.  Just running the vsix from a command shell may also work, but I never had a success on that path.  If you do, please simplify these instructions.  `VSIXInstaller.exe` should be in `C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE>` and the target in `c:\dev\EmacsKeys\bin\Release\Microsoft.VisualStudio.Editor.EmacsEmulation.vsix`.
 
-## then to wrap up in Visual Studio, select the Emacs in the keyboard mapping drop down in Tools/Options/Environment/Keyboard, look for `Apply the following additional mapping scheme:`
+## wrap up in Visual Studio
+
+select the Emacs in the keyboard mapping drop down in Tools/Options/Environment/Keyboard, look for `Apply the following additional mapping scheme:`
 
 Restart Visual Studio, and it worked for me...
 
